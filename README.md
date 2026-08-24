@@ -89,6 +89,10 @@
 - 补充常见问题排查，例如某一路不启动、通道温升不一致、电源纹波异常等。
 - 后续如开源固件，可增加编译、烧录、校准和参数配置说明。
 
+## Source Code
+
+本仓库已补充源码压缩包 `code/ch32v203-4in1-esc-source-code.zip`，包含四合一无刷电调相关固件源码。源码归档说明、SHA256 校验值和打包边界见 `docs/SOURCE_CODE.md`。
+
 ## License
 
 This hardware design is released under CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P-2.0). See LICENSE. If firmware is added later, place a separate software license in the firmware directory.
