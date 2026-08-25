@@ -2,11 +2,11 @@
 
 ## 项目背景
 
-本项目是一款面向多旋翼无人机动力系统的四合一无刷电调硬件。相比单体电调，四合一电调更接近整机实际使用形态：四路电机驱动集中在同一块板上，电源输入、信号连接和机架布线都会更整洁，也更符合四旋翼平台对体积、重量和装配效率的要求。
+本项目是一块面向多旋翼无人机动力系统的四合一无刷电调硬件。四路电机驱动集中在同一块板上，可以减少机架布线，让电源输入、控制信号和电机输出更集中。
 
-项目采用沁恒 CH32V203F8U6 作为主控，FD6288Q 作为栅极驱动，WSD7040DN 作为功率 MOSFET，支持 4-6S 宽电压输入。它可以看作是单体电调项目向整机动力平台的一次推进：单体电调用来验证一个通道能不能稳定工作，四合一电调则要面对四路通道同时运行时的供电、散热、布局和一致性问题。
+项目采用 CH32V203F8U6 作为主控，FD6288Q 作为栅极驱动，WSD7040DN 作为功率 MOSFET，支持 4-6S 输入。它是在单体电调基础上的多通道版本，重点关注四路通道同时工作时的供电、散热、布局和一致性。
 
-这个项目比较适合展示清晰的工程推进关系：不是孤立地画了五块板，而是从单体电调、四合一电调、飞控到整机控制逐步搭建无人机硬件生态。它的价值在于把多旋翼最核心的动力输出部分做成可复用、可检查、可继续迭代的硬件工程。
+本仓库保留硬件工程、测试记录和实物照片，方便查看多旋翼动力输出部分的设计细节，也方便后续和飞控、电源分配、电机测试一起继续完善。
 
 当前目录包含立创 EDA 专业版硬件工程文件：
 
@@ -89,15 +89,15 @@
 - 补充常见问题排查，例如某一路不启动、通道温升不一致、电源纹波异常等。
 - 后续如开源固件，可增加编译、烧录、校准和参数配置说明。
 
-## Documentation Index
+## 文档入口
 
-- [Source code archive notes](docs/SOURCE_CODE.md)
-- [Source archive manifest](docs/SOURCE_MANIFEST.md)
-- [Firmware usage notes](docs/FIRMWARE_USAGE.md)
-- [Source verification checklist](docs/SOURCE_VERIFICATION.md)
-- [Assessment evidence checklist](docs/ASSESSMENT_EVIDENCE.md)
-- [Project photos](docs/PHOTOS.md)
-- [Open-source evidence index](docs/OPEN_SOURCE_EVIDENCE.md)
+- [源码压缩包说明](docs/SOURCE_CODE.md)
+- [源码清单](docs/SOURCE_MANIFEST.md)
+- [固件使用说明](docs/FIRMWARE_USAGE.md)
+- [源码检查清单](docs/SOURCE_VERIFICATION.md)
+- [项目照片](docs/PHOTOS.md)
+- [项目维护记录](docs/PROJECT_LOG.md)
+
 ## Source Code
 
 本仓库已补充源码压缩包 `code/ch32v203-4in1-esc-source-code.zip`，包含四合一无刷电调相关固件源码。源码归档说明、SHA256 校验值和打包边界见 `docs/SOURCE_CODE.md`。
